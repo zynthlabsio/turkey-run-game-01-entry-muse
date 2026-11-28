@@ -222,7 +222,7 @@ export class Game {
         it.eaten = true;
         this.corn += 1;
         this.score += WORLD.cornScore;
-        this.farmer.loseGround(6);
+        this.farmer.loseGround(FARMER.fallBackPerCorn);
         this.sound.corn();
         this.addFloater(`+${WORLD.cornScore}`, it.x, it.y - 10);
       } else if (it.kind === 'feather') {
@@ -234,7 +234,7 @@ export class Game {
       } else if (this.turkey.invulnerable <= 0 && this.turkey.featherTimer <= 0) {
         this.lives -= 1;
         this.turkey.hurt();
-        this.farmer.gainGround(70);
+        this.farmer.gainGround(FARMER.catchUpPerHit);
         this.shake = 0.35;
         this.sound.hurt();
         this.addFloater('OUCH!', this.turkey.x, this.turkey.y - 24, '#ff6b6b', 28);

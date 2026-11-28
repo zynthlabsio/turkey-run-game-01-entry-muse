@@ -38,7 +38,6 @@ export class Turkey {
       this.vy = PLAYER.jumpVelocity;
       this.onGround = false;
       this.sliding = false;
-      this.jumpQueued = false;
       return 'jump';
     }
     // Slide: a quick duck under the low-hanging knives.

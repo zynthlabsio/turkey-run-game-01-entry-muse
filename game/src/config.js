@@ -26,7 +26,6 @@ export const PLAYER = {
 };
 
 export const FARMER = {
-  baseSpeed: 218, // world px/s the farmer covers when the turkey dawdles
   catchUpPerHit: 70, // px the farmer gains each time the turkey is hurt
   fallBackPerCorn: 6, // px the farmer loses per corn cob eaten
   tauntEvery: 7, // seconds between the farmer's shouts
